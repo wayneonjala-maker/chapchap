@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+
+    <section id="contact"> name</section>
+
+    <div id="hero"> number </div>
+ 
+        <!-- form tag-->    
+        <form action="submit" method="POST" id="main-form">
+            <legend> <marquee behavior="" direction="left">Welcome to Our Form</marquee> </legend>
+
+        <!--input type-->
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name"/>
+
+        <label for="email1">Email</label>
+        <input type="email" id="email1" name="email" placeholder="Enter your email"/>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Min 8 characters"/>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="1" max="120"/>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="+254700000000"/>
+
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob"/>
+
+        <div>
+            <input type="checkbox" id="terms" name="terms" value="agreed"/>
+            <label for="terms">I agree to the terms and conditions</label>
+        </div>
+
+        <div>
+            <input type="radio" id="male" name="gender" value="male"/>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female"/>
+            <label for="female">Female</label>
+        </div>
+
+        <input type="submit" value="Submit"/>
+        <input type="reset" value="Reset"/>
+
+
+
+
+    <!--label-->
+
+    <label for="Email">Email:</label>
+    <input type="email" id="Email" name="email" placeholder="Enter your email"/>
+    <!--Select and Option tags-->
+    <label for="subject">Subject:</label>
+    <select id="subject" name="subject">
+        <option value="general">General Inquiry</option>
+        <option value="support">Support</option>
+        <option value="feedback">Feedback</option>
+        <option value="billing">Billing</option>
+    </select>
+
+    </form>
+
+</body>
+</html>
